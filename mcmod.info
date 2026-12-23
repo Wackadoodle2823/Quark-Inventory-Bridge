@@ -1,0 +1,3 @@
+[
+  {"modid":"theoneinventorycompat","name":"Quark Inventory Bridge","description":"Quark integration for AW2 and Improved Backpacks, plus Deposit and Merge for vanilla chests and AstikorCarts cargo carts.","version":"1.1.0","mcversion":"1.12.2","authorList":["The One"],"dependencies":["quark","ancientwarfare"]}
+]
